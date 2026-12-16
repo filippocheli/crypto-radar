@@ -14,7 +14,7 @@ Analisi tecnica, segnali RSI e market pulse per 15 token (BTC, ETH, SOL, ONDO, X
   - `vendor/d3.min.js`: la libreria dei grafici.
 - `scripts/update_prices.py` scarica da [data.binance.vision](https://data.binance.vision) le candele che mancano.
 - `tokens.json` è l'elenco dei token di cui scaricare i prezzi.
-- `.github/workflows/pages.yml` ogni notte aggiorna i prezzi, salva il CSV nel repository e ripubblica il sito.
+- `.github/workflows/pages.yml` ogni notte aggiorna i prezzi, salva il CSV nel repository e ripubblica il sito sul ramo `gh-pages` (GitHub Pages: Source "Deploy from a branch", ramo `gh-pages`, cartella `/`).
 
 Nel browser, la pagina prova anche a leggere le candele più recenti dall'API pubblica di Binance
 (`data-api.binance.vision`) per mostrare il prezzo di adesso; se non risponde, usa solo il file storico.
