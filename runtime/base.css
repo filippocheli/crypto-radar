@@ -1,0 +1,56 @@
+/* Crypto Radar: base tokens and styles that the dashboard runtime provided inside Claude. */
+:root {
+  color-scheme: light;
+  --font-anthropic-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --color-bg: #fff;
+  --color-panel: #fff;
+  --color-fg: #0f172a;
+  --color-fg-muted: #64748b;
+  --color-border-line: #e2e8f0;
+  --color-ok: #059669;
+  --color-bad: #dc2626;
+  --color-warn: #d97706;
+  --cds-text-secondary: #64748b;
+  --cds-font-size-caption: 12.5px;
+  --cds-font-size-body: 14.5px;
+  --cds-font-size-heading: 19px;
+  --cds-font-weight-medium: 560;
+  --cds-chart-muted: #94a3b8;
+  --cds-chart-reference: #94a3b8;
+  --cds-chart-axis: #94a3b8;
+  --cds-chart-grid: #eef2f7;
+  --cds-surface-popover: #0f172a;
+  --cds-shadow-popover: 0 12px 32px -8px rgba(15, 23, 42, .35);
+  --cds-ease-out: cubic-bezier(.2, .8, .2, 1);
+  --cds-dur-slow: 320ms;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { background: #fff; }
+body {
+  margin: 0;
+  padding: clamp(12px, 3vw, 32px);
+  font-family: var(--font-anthropic-sans);
+  font-size: var(--cds-font-size-body);
+  line-height: 1.5;
+  color: var(--color-fg);
+  -webkit-font-smoothing: antialiased;
+}
+body > .cl { max-width: 1280px; margin: 0 auto; }
+img { max-width: 100%; }
+button, input, select { font: inherit; }
+h1, h2, h3 { line-height: 1.25; }
+.dash-select {
+  appearance: none;
+  font: inherit;
+  font-size: var(--cds-font-size-body);
+  color: var(--color-fg);
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 4.5 6 7.5 9 4.5' fill='none' stroke='%2364748b' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 10px center / 12px;
+  border: 1px solid var(--color-border-line);
+  border-radius: 10px;
+  padding: 6px 30px 6px 10px;
+  cursor: pointer;
+}
+.dash-skeleton { color: transparent !important; background: linear-gradient(90deg, #eef2f7, #f8fafc, #eef2f7); background-size: 200% 100%; border-radius: 6px; animation: dash-sk 1.2s ease-in-out infinite; }
+@keyframes dash-sk { to { background-position: -200% 0; } }
+/* The "Add Crypto" box needs Claude's database: not on the public site. */
+.cl-add, .cl-pending { display: none !important; }
